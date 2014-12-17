@@ -1,3 +1,7 @@
+https://twitter.com/polesasunder/status/543513056941060096
+
+![https://twitter.com/polesasunder/status/543513056941060096](https://pbs.twimg.com/media/B4rxy8iCYAECggf.png)
+
 https://twitter.com/yokofakun/status/540898297125543937
 ![https://twitter.com/yokofakun/status/540898297125543937](https://pbs.twimg.com/media/B4GoInWIQAAuwp1.png:large)
 
