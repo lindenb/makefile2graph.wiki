@@ -8,3 +8,5 @@ https://twitter.com/yokofakun/status/540898297125543937
 https://twitter.com/yokofakun/status/540814349758394368
 ![https://twitter.com/yokofakun/status/540814349758394368](https://pbs.twimg.com/media/B4FbyPDIQAAZ9Hl.png:large)
 
+https://twitter.com/yokofakun/status/552071035491991552
+![https://twitter.com/yokofakun/status/552071035491991552](https://pbs.twimg.com/media/B6lZrj_IQAI9o89.jpg)
